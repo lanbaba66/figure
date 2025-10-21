@@ -1,0 +1,2 @@
+# figure
+A figure bed
